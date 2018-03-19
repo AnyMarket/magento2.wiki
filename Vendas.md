@@ -8,4 +8,16 @@ Tela onde será configurado todos os parâmetros para a importação de vendas d
 ### Detalhamento sobre Configurações de Vendas
 A configuração de vendas é algo bem detalhado e deve ser respeitado as regras de cada usuário.
 <br>
-<img src="http://developers.anymarket.com.br.s3.amazonaws.com/img/magento2/order_details.png" width="60%">
+<img src="http://developers.anymarket.com.br.s3.amazonaws.com/img/magento2/order_details2.png" width="60%">
+<br>
+
+1. Campo onde deve ser definido o fluxo de integração de Pedidos.
+2. Linha de Status onde será apresentado de onde está vindo o status para venda em questão (A: ANYMARKET, M: Magento, A/M: ANYMARKET e Magento)
+3. Campos onde deve ser informado os atributos correspondentes ao ANYMARKET -> Magento.
+4. Campos onde deve ser informado os atributos correspondentes ao Magento -> ANYMARKET. (Obs.: muita atenção para não gerar um laço de status, fazendo com que o status do mesmo fique travado).
+5. Grupo de clientes em que o modulo deve criar os clientes caso não estejam cadastrados previamente no Magento.
+6. Método de envio em que será inserido o Pedido ao enviar para o Magento (por padrão é utilizado o flatrate_flatrate).
+7. Método de pagamento em que será inserido o Pedido ao enviar para o Magento (por padrão será utilizado o método chekmo).
+
+
+
