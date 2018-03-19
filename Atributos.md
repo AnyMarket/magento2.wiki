@@ -21,7 +21,7 @@ Atributos com múltiplos valores (**Gênero, Origem, Calculo de Preço**) devem 
    NACIONAL_IMPORTACAO_MENOS_40_PORCENTO,  
    ESTRANGEIRA_SEM_SIMILAR_NACIONAL,  
    ESTRANGEIRA_ADQUIRIDA_NO_MERCADO_INTERNO_SEM_SIMILAR  
-* **Cálculo de Preço:** 
+* **Cálculo de Preço:**  
    COST,  
    SKU_MARKETPLACE  
    SKU  
