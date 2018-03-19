@@ -23,7 +23,7 @@ A configuração de vendas é algo bem detalhado e deve ser respeitado as regras
 
 ### Configurações Nota Fiscal
 <br>
-<img src="http://developers.anymarket.com.br.s3.amazonaws.com/img/magento2/nota_fiscal.png" width="50%">
+<img src="http://developers.anymarket.com.br.s3.amazonaws.com/img/magento2/nota_fiscal.png">
 <br>
 
 Essa informação deve ser inserida no Comentario da Fatura, sempre respeitando o formato inserido nessa configuração; Seguindo o exemplo apresentado na imagem a chave inserida deve ser: **Chave de acesso:99999999,DATA:99/99/9999 99:99:99**
