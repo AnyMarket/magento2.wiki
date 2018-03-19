@@ -1,4 +1,4 @@
-Configuração responsável por toda a integração de Anúncios do Modulo.
+Responsável pela definição do fluxo de integração com o Magento através do campo “Fluxo de Integração Produtos”; além disso, também é possível definir se será atualizado apenas Preço, Estoque e Status para produtos integrados.
 <br>
 <img src="http://developers.anymarket.com.br.s3.amazonaws.com/img/magento2/transmission.png" width="80%">
 
