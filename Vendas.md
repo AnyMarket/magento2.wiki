@@ -1,7 +1,7 @@
 Tela onde será configurado todos os parâmetros para a importação de vendas do módulo, será explicado mais à frente em mais detalhes.
 <br>
 <br>
-<img src="http://developers.anymarket.com.br.s3.amazonaws.com/img/magento2/vendas.png" width="60%">
+<img src="http://developers.anymarket.com.br.s3.amazonaws.com/img/magento2/vendas.png">
 
 <hr>
 
@@ -28,6 +28,6 @@ A configuração de vendas é algo bem detalhado e deve ser respeitado as regras
 
 Essa informação deve ser inserida no Comentario da Fatura, sempre respeitando o formato inserido nessa configuração; Seguindo o exemplo apresentado na imagem a chave inserida deve ser: **Chave de acesso:99999999,DATA:99/99/9999 99:99:99**
 
-Caso não seja informado as chaves de Data, sera considerado a data do comentário no Magento.
+**Caso não seja informado as chaves de Data, sera considerado a data do comentário no Magento.**
 
 
