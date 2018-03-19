@@ -11,8 +11,12 @@ Todos os Atributos com exceção de "Integrar Anymarket" podem ter qualquer tipo
 O Atributo Integrar Anymarket deve ser configurado com a opção SIM/NÃO no Magento.
 
 Atributos com múltiplos valores (**Gênero, Origem, Calculo de Preço**) devem ser sempre seguidos os Padrões e conter todos em suas opções:
-* **Gênero:**
-   MALE, FEMALE, UNISSEX, BOY, GIRL
+* **Gênero:**  
+   MALE,  
+   FEMALE,  
+   UNISSEX,  
+   BOY,  
+   GIRL
 * **Origem:**  
    NACIONAL,  
    ESTRANGEIRA_IMPORTACAO_DIRETA,  
