@@ -31,3 +31,5 @@ Atributos com múltiplos valores (**Gênero, Origem, Calculo de Preço**) devem 
    SKU_MARKETPLACE  
    SKU  
 
+Em caso desses atributos serem do tipo "Menu Suspenso" obrigatoriamente os valores devem ser iguais na loja que esta configurada no Anymarket. 
+
